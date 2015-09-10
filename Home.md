@@ -12,3 +12,6 @@ Note that ncurses appears to play badly with it, though, so you probably want to
 [![White noise](https://asciinema.org/a/19919.png)](https://asciinema.org/a/19919)
 
 [![Julia set](https://asciinema.org/a/20055.png)](https://asciinema.org/a/20055)
+
+[![Bar charts](https://asciinema.org/a/26114.png)](https://asciinema.org/a/26114)
+
