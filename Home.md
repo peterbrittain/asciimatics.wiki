@@ -15,3 +15,4 @@ Note that ncurses appears to play badly with it, though, so you probably want to
 
 [![Bar charts](https://asciinema.org/a/26114.png)](https://asciinema.org/a/26114)
 
+[![Cogs](https://asciinema.org/a/26115.png)](https://asciinema.org/a/26115)
