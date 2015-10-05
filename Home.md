@@ -3,8 +3,6 @@ Welcome to the asciimatics gallery
 
 If you found asciimatics useful, why not share your results with others in this wiki?  I have found that [asciinema](https://asciinema.org/) makes life incredibly easy to record and publish ASCII animations.
 
-Note that ncurses appears to play badly with it, though, so you probably want to use [blessed](https://github.com/jquast/blessed) to resolve recording errors.  For an example of how to use it, see the [not_curses.py](https://github.com/peterbrittain/asciimatics/blob/master/samples/not_curses.py) sample code.
-
 [![ASCII Clock](https://asciinema.org/a/19921.png)](https://asciinema.org/a/19921)
 
 [![Colour images](https://asciinema.org/a/19920.png)](https://asciinema.org/a/19920)
