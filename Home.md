@@ -7,6 +7,8 @@ If you found asciimatics useful, why not share your results with others in this 
 
 [![Colour images](https://asciinema.org/a/19920.png)](https://asciinema.org/a/19920)
 
+[![Fire](https://asciinema.org/a/28404.png)](https://asciinema.org/a/28404)
+
 [![White noise](https://asciinema.org/a/19919.png)](https://asciinema.org/a/19919)
 
 [![Julia set](https://asciinema.org/a/20055.png)](https://asciinema.org/a/20055)
