@@ -13,6 +13,8 @@ If you found asciimatics useful, why not share your results with others in this 
 
 [![Julia set](https://asciinema.org/a/20055.png)](https://asciinema.org/a/20055)
 
+[![Xmas](https://asciinema.org/a/31718.png)](https://asciinema.org/a/31718)
+
 [![Bar charts](https://asciinema.org/a/26114.png)](https://asciinema.org/a/26114)
 
 [![Cogs](https://asciinema.org/a/26115.png)](https://asciinema.org/a/26115)
