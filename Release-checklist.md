@@ -1,3 +1,11 @@
+## Warning: building on Windows is not safe
+
+The CRLF format breaks PYPI and so formatting of the long description goes horribly wrong.
+
+*Needs further testing on next distribution.*
+
+## Building a new release
+
 Quick checklist before going public with a new release:
 
 1. Check CHANGES.rst is up to date.
