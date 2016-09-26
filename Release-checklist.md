@@ -3,7 +3,7 @@
 There are 2 known issues with building the public package on Windows:
 
 1. The CRLF format breaks PYPI and so formatting of the long description goes horribly wrong.
-2. The resulting package insists on installing pypi on Linux.
+2. The resulting package insists on installing pypi on Linux.   See http://stackoverflow.com/a/32955538/4994021 for a fix in more modern builds.
 
 *Needs further testing on next distribution.  In the meantime only build releases on Linux.*
 
