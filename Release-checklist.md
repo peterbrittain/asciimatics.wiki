@@ -23,5 +23,6 @@ Quick checklist before going public with a new release:
    - python setup.py sdist
    - python setup.py bdist_wheel --universal
    - Check these two files install and can run latest samples.
+   - Try uploading to [pypitest](https://wiki.python.org/moin/TestPyPI) and then installing on all platforms
    - twine upload dist/*  (assuming just have new builds to upload).
 7. Release!
