@@ -1,11 +1,8 @@
 ## Warning: building on Windows is not safe
 
-There are 2 known issues with building the public package on Windows:
+There is currently a known issue with building the public package on Windows: the CRLF format breaks PYPI and so formatting of the long description goes horribly wrong.
 
-1. The CRLF format breaks PYPI and so formatting of the long description goes horribly wrong.
-2. The resulting package insists on installing pypi on Linux.   See http://stackoverflow.com/a/32955538/4994021 for a fix in more modern builds.
-
-*Needs further testing on next distribution.  In the meantime only build releases on Linux.*
+In addition, the last time I tried, the resulting package insisted on installing pypiwin32 on Linux.   I believe that this may have been fixed by my recent application of http://stackoverflow.com/a/32955538/4994021, but haven't yet verified this, so...  ***This still needs further testing on next distribution.  In the meantime only build releases on Linux.***
 
 ## Building a new release
 
@@ -25,4 +22,5 @@ Quick checklist before going public with a new release:
    - Check these two files install and can run latest samples.
    - Try uploading to [pypitest](https://wiki.python.org/moin/TestPyPI) and then installing on all platforms
    - twine upload dist/*  (assuming just have new builds to upload).
-7. Release!
+7. Push tag to github if not done from there originally.
+8. Release!
