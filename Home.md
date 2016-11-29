@@ -19,6 +19,8 @@ If you found asciimatics useful, why not share your results with others in this 
 
 [![Xmas](https://asciinema.org/a/31718.png)](https://asciinema.org/a/31718)
 
+[![Happy New Year!](https://asciinema.org/a/94454.png)](https://asciinema.org/a/94454
+
 [![Bar charts](https://asciinema.org/a/26114.png)](https://asciinema.org/a/26114)
 
 [![Cogs](https://asciinema.org/a/26115.png)](https://asciinema.org/a/26115)
