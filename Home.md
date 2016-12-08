@@ -9,6 +9,8 @@ If you found asciimatics useful, why not share your results with others in this 
 
 [![Text UI widgets](https://asciinema.org/a/45946.png)](https://asciinema.org/a/45946)
 
+[![Particle systems](https://asciinema.org/a/95472.png)](https://asciinema.org/a/95472)
+
 [![Pac man](https://asciinema.org/a/47568.png)](https://asciinema.org/a/47568)
 
 [![Fire](https://asciinema.org/a/28404.png)](https://asciinema.org/a/28404)
