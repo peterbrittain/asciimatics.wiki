@@ -14,13 +14,16 @@ Quick checklist before going public with a new release:
    - Consider deleting badges in RST
 3. Check everything in and run the full set of tests.
 4. Create new branch for major updates.
+   - create in Github
+   - git pull/merge
 5. Check latest docs build (and update RTD build branches as needed - try to keep 3 active).
 6. Tag, rebuild and check the dist installs.
-   - python setup.py test
-   - python setup.py sdist
-   - python setup.py bdist_wheel --universal
-   - Check these two files install and can run latest samples.
+   - `git tag <version>`
+   - `python setup.py test`
+   - `python setup.py bdist_wheel --universal`
+   - Check these files install and can run latest samples.
    - Try uploading to [pypitest](https://wiki.python.org/moin/TestPyPI) and then installing on all platforms
-   - twine upload dist/*  (assuming just have new builds to upload).
+   - `twine upload dist/asciimatics*`  (assuming just have new builds to upload).
 7. Push tag to github if not done from there originally.
+   - `git push origin <tag>`
 8. Release!
