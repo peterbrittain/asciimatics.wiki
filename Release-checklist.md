@@ -10,8 +10,7 @@ Quick checklist before going public with a new release:
 
 1. Check CHANGES.rst is up to date.
 2. Update README.rst to reference new release in any URLs.
-   - Definitely update sample URL
-   - Consider deleting badges in RST
+   - Update sample URL
 3. Check everything in and run the full set of tests.
 4. Create new branch for major updates.
    - create in Github
@@ -26,4 +25,5 @@ Quick checklist before going public with a new release:
    - `twine upload dist/asciimatics*`  (assuming just have new builds to upload).
 7. Push tag to github if not done from there originally.
    - `git push origin <tag>`
-8. Release!
+8. Force re-build of docs if necessary to pick up tagged version.
+9. Release!
