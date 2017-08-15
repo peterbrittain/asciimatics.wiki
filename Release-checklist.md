@@ -27,3 +27,4 @@ Quick checklist before going public with a new release:
    - `git push origin <tag>`
 8. Force re-build of docs if necessary to pick up tagged version.
 9. Release!
+10. Edit realse notes for tag on github.
