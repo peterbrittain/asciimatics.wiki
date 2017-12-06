@@ -21,10 +21,12 @@ Quick checklist before going public with a new release:
    - `python setup.py test`
    - `python setup.py bdist_wheel --universal`
    - Check these files install and can run latest samples.
-   - Try uploading to [pypitest](https://wiki.python.org/moin/TestPyPI) and then installing on all platforms
+   - Try uploading to [pypitest](https://packaging.python.org/guides/using-testpypi/) and then installing on all platforms
+      - `twine upload -r pypitest twine upload dist/asciimatics*`
+      - `pip install -U --index-url https://test.pypi.org/simple/ asciimatics`
    - `twine upload dist/asciimatics*`  (assuming just have new builds to upload).
 7. Push tag to github if not done from there originally.
    - `git push origin <tag>`
 8. Force re-build of docs if necessary to pick up tagged version.
 9. Release!
-10. Edit realse notes for tag on github.
+10. Edit release notes for tag on github.
