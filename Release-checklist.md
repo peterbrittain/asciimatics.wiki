@@ -22,7 +22,7 @@ Quick checklist before going public with a new release:
    - `python setup.py bdist_wheel --universal`
    - Check these files install and can run latest samples.
    - Try uploading to [pypitest](https://packaging.python.org/guides/using-testpypi/) and then installing on all platforms
-      - `twine upload -r pypitest twine upload dist/asciimatics*`
+      - `twine upload -r pypitest dist/asciimatics*`
       - `pip install -U --index-url https://test.pypi.org/simple/ asciimatics`
    - `twine upload dist/asciimatics*`  (assuming just have new builds to upload).
 7. Push tag to github if not done from there originally.
