@@ -19,8 +19,8 @@ Quick checklist before going public with a new release:
 6. Tag, rebuild and check the dist installs.
    - `git tag <version>`
    - `python setup.py test`
-   - `python setup.py bdist_wheel --universal`
-   - Check these files install and can run latest samples.
+   - `python setup.py sdist bdist_wheel --universal`
+   - Check that both these files (sdist and wheel) install and can run latest samples.
    - Try uploading to [pypitest](https://packaging.python.org/guides/using-testpypi/) and then installing on all platforms
       - `twine upload -r pypitest dist/asciimatics*`
       - `pip install -U --index-url https://test.pypi.org/simple/ asciimatics`
