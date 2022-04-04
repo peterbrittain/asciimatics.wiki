@@ -28,3 +28,12 @@ If you found asciimatics useful, why not share your results with others in this 
 [![Cogs](https://asciinema.org/a/26115.png)](https://asciinema.org/a/26115)
 
 [![Asciimatics Matrix](https://asciinema.org/a/19942.png)](https://asciinema.org/a/19942)
+
+The [MusicPlayerPlus project](https://github.com/doctorfree/MusicPlayerPlus) includes several asciimatics animations.
+A video of one of them, based on the `credits.py` sample, doesn't add a lot in terms of asciimatics effects or renderers
+but does add an audio track by executing MPlayer from within the asciimatics script. It also adds signal handling to
+fade the audio on exit and illustrates how to communicate with MPlayer in slave mode via a named pipe. I wrote a wiki
+article, [Anatomy of an ASCIImatics Script](https://github.com/doctorfree/MusicPlayerPlus/wiki/Asciimatics-Anatomy)
+with code annotations detailing how this was done. View the MusicPlayerPlus ASCIImatics video on YouTube:
+
+[![MusicPlayerPlus Intro](https://i.imgur.com/UH2A21h.png)](https://www.youtube.com/watch?v=r7XLA9tO45Q "MusicPlayerPlus ASCIImatics Intro")
