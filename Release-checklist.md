@@ -2,7 +2,7 @@
 
 The latest code should be able to use github actions to create a release.  New process is as follows:
 
-
+0. Consider fixing up github signing action...  or delete and doc manual process!!
 1. Check CHANGES.rst is up to date.
 2. Update README.rst to reference new release in any URLs.
    - Update sample URL
