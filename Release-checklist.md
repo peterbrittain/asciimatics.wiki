@@ -1,3 +1,24 @@
+## Using the github actions
+
+The latest code should be able to use github actions to create a release.  New process is as follows:
+
+
+1. Check CHANGES.rst is up to date.
+2. Update README.rst to reference new release in any URLs.
+   - Update sample URL
+3. Check everything in and check pipeline works.
+   - Use test pypi package to check pip can install.
+4. Push new tag.
+   - Create new branch in GitHub.
+   - `git pull`
+   - `git checkout <branch>`
+   - `git tag <version>`
+   - `git push origin <tag>`
+5. Force re-build of docs if necessary to pick up tagged version.
+6. Edit release notes for tag on github.
+
+The rest of this article is for older release with no workflows...
+
 ## Warning: building on Windows is not safe
 
 There is currently a known issue with building the public package on Windows: the CRLF format breaks PYPI and so formatting of the long description goes horribly wrong.
